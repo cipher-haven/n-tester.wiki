@@ -4,10 +4,10 @@ This wiki provides documentation for the N-Tester script, which performs a netwo
 
 ## Pages
 
-- [Features](https://github.com/yourusername/n-tester/wiki/Features)
-- [Installation](https://github.com/yourusername/n-tester/wiki/Installation)
-- [Usage](https://github.com/yourusername/n-tester/wiki/Usage)
-- [Example Usage](https://github.com/yourusername/n-tester/wiki/Output)
+- [Features](https://github.com/cipher-haven/n-tester/wiki/Features)
+- [Installation](https://github.com/cipher-haven/n-tester/wiki/Installation)
+- [Usage](https://github.com/cipher-haven/n-tester/wiki/Usage)
+- [Example Usage](https://github.com/cipher-haven/n-tester/wiki/Output)
 
 
 
@@ -26,7 +26,7 @@ To use the N-Tester script, you need to install the required libraries. Follow t
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/yourusername/n-tester.git
+   git clone https://github.com/cipher-haven/n-tester.git
    cd n-tester
 
 Install the required libraries using pip:
